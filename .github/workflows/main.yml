@@ -1,0 +1,13 @@
+name: System Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  uname:
+    name: Run uname
+    runs-on: ubuntu-latest
+    steps:
+      - name: Show system information
+        run: uname -a
+        
